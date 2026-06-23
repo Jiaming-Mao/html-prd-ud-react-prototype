@@ -1,9 +1,9 @@
 ---
-name: snapshot-prototype
-description: Preserve user-provided HTML as a pixel-perfect React/Vite baseline via an HTML-backed shell, analyze an optional PRD or prompt, align a UI and interaction plan for the selected scope, then implement the confirmed prototype with Universe Design components where applicable. Use when the user provides an HTML export/snapshot plus a PRD, Lark/Feishu doc, screenshots, or natural-language requirements and wants a high-fidelity React/Vite prototype.
+name: design-demo
+description: Create a high-fidelity design demo from user-provided HTML by preserving the snapshot as a pixel-perfect React/Vite baseline, analyzing an optional PRD or prompt, aligning a UI and interaction plan for the selected scope, then implementing the confirmed prototype with Universe Design components where applicable. Use when the user provides an HTML export/snapshot plus a PRD, Lark/Feishu doc, screenshots, or natural-language requirements and wants a high-fidelity React/Vite design demo.
 ---
 
-# HTML + PRD + UD React Prototype
+# Design Demo
 
 Preserve an existing HTML page as a pixel-perfect React/Vite visual baseline, then layer a scoped prototype on top from a PRD or prompt. The workflow has two stages: Stage 1 renders the original HTML unchanged; Stage 2 adds only the user-confirmed scope using Universe Design (UD) components.
 

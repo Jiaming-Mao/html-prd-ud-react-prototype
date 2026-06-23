@@ -1,8 +1,8 @@
-# Snapshot Prototype
+# Design Demo
 
 Preserve a user-provided HTML export as a pixel-perfect React/Vite baseline, then layer a scoped prototype from a PRD, Lark/Feishu document, screenshot, or prompt on top of it.
 
-This skill is designed for high-fidelity prototype work where the original HTML snapshot remains the visual source of truth and confirmed PRD scope is implemented with Universe Design components when applicable.
+This skill is designed for high-fidelity design demo work where the original HTML snapshot remains the visual source of truth and confirmed PRD scope is implemented with Universe Design components when applicable.
 
 ## Contents
 
